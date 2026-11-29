@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Database and personal memory
+*.db
+*.sqlite3
+
+# Backups
+backup/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+nexus activate file
+server_backup.py

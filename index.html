@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NEXSUS AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>🤖 NEXSUS AI</h2>
+
+        <button id="new-chat">
+            ＋ New Chat
+        </button>
+
+        <div class="history">
+
+            <p class="history-heading">
+                CHAT HISTORY
+            </p>
+
+            <div id="chat-history-list"></div>
+
+        </div>
+
+        <div class="sidebar-footer">
+            Personal AI Assistant
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CHAT -->
+
+    <main class="chat-container">
+
+        <header class="topbar">
+
+            <h3 id="active-chat-title">
+                NEXSUS AI
+            </h3>
+
+            <span>● Online</span>
+
+        </header>
+
+
+        <!-- VOICE STATUS -->
+
+        <div id="voice-status" class="voice-status">
+            Voice assistant is OFF
+        </div>
+
+
+        <!-- CHAT MESSAGES -->
+
+        <div id="chat-messages" class="chat-messages">
+
+            <div class="welcome">
+
+                <h1>Hello! 👋</h1>
+
+                <h2>I'm Nexsus AI</h2>
+
+                <p>How can I help you today?</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- INPUT AREA -->
+
+        <div class="input-area">
+
+            <button id="wake-button"
+                    title="Toggle Hey Nexsus">
+                🔇
+            </button>
+
+            <button id="mic-button"
+                    title="Manual microphone">
+                🎤
+            </button>
+
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Message Nexsus AI..."
+                autocomplete="off"
+            >
+
+            <button id="send-button">
+                ➤
+            </button>
+
+        </div>
+
+
+        <p class="footer-text">
+            Nexsus AI can make mistakes.
+            Verify important information.
+        </p>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
